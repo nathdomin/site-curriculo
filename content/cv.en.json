@@ -62,6 +62,22 @@
       "video": "/img/uploads/agente-rh-demo.mp4"
     },
     {
+      "title": "Echoes of Eternia",
+      "description": "Pixel art MMORPG built in Godot 4, with a dedicated cloud server for up to 16 players at once. The server has the final say on damage, monster AI, XP, items, quests and chat, and checks each player's speed to block cheating. ENet networking over UDP encrypted with DTLS, passwords stored with salted PBKDF2, automatic reconnection without asking for the password again, and a self-updating client that verifies the SHA-256 of each download. It has 3 zones, 3 classes with crowd-control and healing skills, a boss with an area attack, inventory, parties of up to 4 and NPC quests. It runs on an Oracle Always Free VM at zero cost. The game itself is in Portuguese.",
+      "link": "",
+      "repo": "https://github.com/nathdomin/EchoesOfEternia",
+      "image": "/img/uploads/echoes-of-eternia.png",
+      "tags": [
+        "Godot 4",
+        "GDScript",
+        "Multiplayer",
+        "Dedicated Server",
+        "Game Dev"
+      ],
+      "featured": false,
+      "note": "Windows game: the download link is in the repository README."
+    },
+    {
       "title": "VivAI+",
       "description": "AI agent for resume screening. It takes PDF or DOCX files, extracts the candidate's data and uses the Gemini API to match the profile against Viva+'s open positions. The analysis ignores sensitive data and evaluates skills only, and the history is stored in a cloud database. The architecture was designed not to crash during usage spikes.",
       "link": "https://agenteia-vivaplus.onrender.com/",

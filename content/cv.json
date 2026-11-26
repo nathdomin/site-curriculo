@@ -62,6 +62,22 @@
       "video": "/img/uploads/agente-rh-demo.mp4"
     },
     {
+      "title": "Echoes of Eternia",
+      "description": "MMORPG em pixel art feito em Godot 4, com servidor dedicado na nuvem para até 16 jogadores ao mesmo tempo. O servidor tem a palavra final em dano, IA dos monstros, XP, itens, missões e chat, e confere a velocidade de cada jogador para barrar trapaça. Rede ENet sobre UDP cifrada com DTLS, senhas guardadas com PBKDF2 e salt, reconexão automática sem pedir a senha de novo e atualização automática do cliente com checagem de SHA-256. Tem 3 zonas, 3 classes com habilidades de controle e cura, chefe com ataque em área, inventário, grupos de até 4 e missões com NPCs. Roda numa VM Oracle Always Free, com custo zero.",
+      "link": "",
+      "repo": "https://github.com/nathdomin/EchoesOfEternia",
+      "image": "/img/uploads/echoes-of-eternia.png",
+      "tags": [
+        "Godot 4",
+        "GDScript",
+        "Multiplayer",
+        "Servidor dedicado",
+        "Game Dev"
+      ],
+      "featured": false,
+      "note": "Jogo para Windows: o download está no README do repositório."
+    },
+    {
       "title": "VivAI+",
       "description": "Agente de IA para triagem de currículos. Recebe arquivos PDF ou DOCX, extrai os dados do candidato e usa a Gemini API para cruzar o perfil com as vagas abertas da Viva+. A análise ignora dados sensíveis e avalia só competências, e o histórico fica salvo em banco de dados na nuvem. A arquitetura foi pensada para não travar em picos de uso.",
       "link": "https://agenteia-vivaplus.onrender.com/",
