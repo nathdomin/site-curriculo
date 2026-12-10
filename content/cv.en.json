@@ -399,7 +399,7 @@
   },
   "experience": [
     {
-      "date": "JANUARY 2026 - PRESENT",
+      "date": "JANUARY 2026 -  DECEMBER 2026",
       "title": "HR Apprentice, Shared Services Center",
       "company": "Coca-Cola FEMSA | Santos - SP",
       "description": "Support for the Human Resources Shared Services Center: handling and resolving tickets on ServiceNow, ensuring service-level agreements (SLAs) are met and internal customers are satisfied, updating corporate spreadsheets, organizing and digitizing documents and supporting the team's high-volume administrative routines."
@@ -409,6 +409,12 @@
       "title": "Office Assistant",
       "company": "Express Courier | Praia Grande - SP",
       "description": "Back-office routines: managing schedules, spreadsheets and the flow of physical and digital documents. Control, sorting and reverse logistics of equipment (PagSeguro card machines), support for field technicians and invoice verification for the finance team."
+    },
+    {
+      "date": "DECEMBER 2026 - NOW",
+      "title": "Customer Sucess Assistant",
+      "company": "Vend+ Food Lab | Santos - SP",
+      "description": "Monitor the client portfolio and support the execution of strategies. Assist with the onboarding of new clients. Conduct follow-ups and maintain frequent contact via WhatsApp and meetings. Organize information within CRM systems, spreadsheets, and other tools. Track performance indicators for restaurants. Record client feedback and support the continuous improvement of processes. Work collaboratively with the team to ensure client satisfaction and retention."
     }
   ],
   "education": [
