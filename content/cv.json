@@ -1,11 +1,11 @@
 {
   "meta_title": "Nathan Domingues | Dev · IA & Web",
-  "meta_description": "Portfólio de Nathan Domingues, estudante de Inteligência Artificial em busca de estágio em desenvolvimento e IA. Agentes de IA, jogos web e aplicações full-stack com Python e TypeScript.",
+  "meta_description": "Portfólio de Nathan Domingues, estudante de Inteligência Artificial. Agentes de IA, jogos web e aplicações full-stack com Python e TypeScript.",
   "hero": {
     "subtitle": "olá, eu sou",
     "name_line1": "Nathan",
     "name_line2": "Domingues",
-    "profession": "Estudante de IA · Busco estágio em Dev e IA",
+    "profession": "Estudante de IA",
     "description": "Construo agentes de IA, jogos que rodam no navegador e aplicações full-stack com Python e TypeScript. Estudante de IA na Unisanta e Assistente de Customer Success na Vend+ Food Lab.",
     "terminal_lines": [
       {
@@ -14,7 +14,7 @@
       },
       {
         "cmd": "cat status.txt",
-        "output": "disponível para estágio"
+        "output": "Assistente de Customer Success na Vend+ Food Lab"
       }
     ],
     "cta_text": "Ver projetos"

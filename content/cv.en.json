@@ -1,11 +1,11 @@
 {
   "meta_title": "Nathan Domingues | Developer · AI & Web",
-  "meta_description": "Portfolio of Nathan Domingues, an Artificial Intelligence student seeking a development and AI internship. AI agents, web games and full-stack applications with Python and TypeScript.",
+  "meta_description": "Portfolio of Nathan Domingues, an Artificial Intelligence student. AI agents, web games and full-stack applications with Python and TypeScript.",
   "hero": {
     "subtitle": "hi, I'm",
     "name_line1": "Nathan",
     "name_line2": "Domingues",
-    "profession": "AI student · Seeking Dev & AI internships",
+    "profession": "AI student",
     "description": "I build AI agents, games that run in the browser and full-stack applications with Python and TypeScript. AI student at Unisanta and Customer Success Assistant at Vend+ Food Lab.",
     "terminal_lines": [
       {
@@ -14,7 +14,7 @@
       },
       {
         "cmd": "cat status.txt",
-        "output": "open to internships"
+        "output": "Customer Success Assistant at Vend+ Food Lab"
       }
     ],
     "cta_text": "View projects"
