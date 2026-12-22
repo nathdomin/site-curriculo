@@ -6,7 +6,7 @@
     "name_line1": "Nathan",
     "name_line2": "Domingues",
     "profession": "Estudante de IA · Busco estágio em Dev e IA",
-    "description": "Construo agentes de IA, jogos que rodam no navegador e aplicações full-stack com Python e TypeScript. Estudante de IA na Unisanta e Jovem Aprendiz de RH na Coca-Cola FEMSA.",
+    "description": "Construo agentes de IA, jogos que rodam no navegador e aplicações full-stack com Python e TypeScript. Estudante de IA na Unisanta e Assistente de Customer Success na Vend+ Food Lab.",
     "terminal_lines": [
       {
         "cmd": "ls stack/",
@@ -20,7 +20,7 @@
     "cta_text": "Ver projetos"
   },
   "about": {
-    "description": "Sou estudante de **Inteligência Artificial** na Universidade Santa Cecília, busco **estágio em desenvolvimento e IA** e desenvolvo projetos web e de IA com **Python**, **TypeScript** e **JavaScript**: um agente que lê currículos e cruza com vagas, um jogo de plataforma que roda no navegador, um sistema de reserva de salas com React e PostgreSQL.\n\nTrabalho com **desenvolvimento assistido por IA** (Claude Code, Gemini, Codex) do protótipo ao deploy, usando engenharia de prompts para planejar, escrever, testar e revisar código. Tudo o que faço fica público no GitHub.\n\nHoje também sou Jovem Aprendiz no CSC de RH da **Coca-Cola FEMSA**. A rotina de alto volume (chamados no ServiceNow, planilhas, documentos) é de onde saem muitas das minhas ideias: processos repetitivos que dá para automatizar.",
+    "description": "Sou estudante de **Inteligência Artificial** na Universidade Santa Cecília, busco **estágio em desenvolvimento e IA** e desenvolvo projetos web e de IA com **Python**, **TypeScript** e **JavaScript**: um agente que lê currículos e cruza com vagas, um jogo de plataforma que roda no navegador, um sistema de reserva de salas com React e PostgreSQL.\n\nTrabalho com **desenvolvimento assistido por IA** (Claude Code, Gemini, Codex) do protótipo ao deploy, usando engenharia de prompts para planejar, escrever, testar e revisar código. Tudo o que faço fica público no GitHub.\n\nSou **Assistente de Customer Success** na **Vend+ Food Lab**, onde apoio a integração de clientes e acompanho indicadores dos restaurantes. Como Jovem Aprendiz de RH na **Coca-Cola FEMSA**, encontrei ideias para automatizar tarefas repetitivas ao lidar com chamados no ServiceNow e atualizar planilhas.",
     "info_boxes": [
       {
         "title": "local",
@@ -36,7 +36,7 @@
       },
       {
         "title": "atualmente",
-        "subtitle": "Jovem Aprendiz RH · Coca-Cola FEMSA"
+        "subtitle": "Assistente de Customer Success · Vend+ Food Lab"
       },
       {
         "title": "idiomas",
@@ -399,22 +399,22 @@
   },
   "experience": [
     {
-      "date": "JANEIRO DE 2026 - DEZEMBRO DE 2026",
+      "date": "9 de dezembro de 2026 – Atual",
+      "title": "Assistente de Customer Success",
+      "company": "Vend+ Food Lab | Santos - SP",
+      "description": "Apoio a integração de novos clientes e acompanho a carteira por WhatsApp e em reuniões. Monitoro indicadores de desempenho dos restaurantes, atualizo o CRM e as planilhas e compartilho o feedback dos clientes com a equipe para melhorar o atendimento e apoiar a retenção."
+    },
+    {
+      "date": "Janeiro de 2026 – 8 de dezembro de 2026",
       "title": "Jovem Aprendiz RH CSC",
       "company": "Coca-Cola FEMSA | Santos - SP",
       "description": "Suporte ao CSC de Recursos Humanos: atendimento e resolução de chamados no ServiceNow, garantindo o cumprimento dos prazos (SLAs) e a satisfação do cliente interno, atualização de planilhas corporativas, organização e digitalização de documentos e apoio às rotinas administrativas de alto volume da equipe."
     },
     {
-      "date": "MARÇO DE 2025 - AGOSTO DE 2025",
+      "date": "Março de 2025 – Agosto de 2025",
       "title": "Auxiliar de Escritório",
       "company": "Express Courier | Praia Grande - SP",
       "description": "Rotinas de backoffice: gestão de agendas, planilhas e do fluxo de documentos físicos e digitais. Controle, triagem e logística reversa de equipamentos (máquinas de cartão PagSeguro), suporte aos técnicos de campo e conferência de notas fiscais para o financeiro."
-    },
-    {
-      "date": "DEZEMBRO DE 2026 - ATUAL",
-      "title": "Assistente de Customer Sucess",
-      "company": "Vend+ Food Lab | Santos SP",
-      "description": "Acompanhar a carteira de clientes e apoiar a execução das estratégias.\n\nAuxiliar no onboarding de novos clientes.\n\nRealizar follow-ups e manter contato frequente via WhatsApp e reuniões.\n\nOrganizar informações em CRM, planilhas e demais ferramentas.\n\nAcompanhar indicadores de desempenho dos restaurantes.\n\nRegistrar feedbacks dos clientes e apoiar na melhoria contínua dos processos.\n\nTrabalhar em conjunto com a equipe para garantir a satisfação e retenção dos clientes."
     }
   ],
   "education": [
