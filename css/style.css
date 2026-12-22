@@ -1047,8 +1047,9 @@ button.t-help-cmd:hover,
 
 .code {
     margin: 0;
+    --gutter: 3.5ch;
     padding: 1.1rem 0;
-    overflow-x: auto;
+    white-space: normal;
     font-family: var(--mono);
     font-size: 0.85rem;
     line-height: 1.85;
@@ -1061,16 +1062,21 @@ button.t-help-cmd:hover,
 
 .code-line {
     display: block;
-    padding: 0 1.25rem 0 0;
-    white-space: pre;
+    position: relative;
+    padding: 0 1rem 0 calc(var(--gutter) + 4ch);
+    text-indent: -4ch;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 .code-line::before {
     counter-increment: line;
     content: counter(line);
-    display: inline-block;
-    width: 2.6rem;
-    padding-right: 1rem;
+    position: absolute;
+    left: 0;
+    width: var(--gutter);
+    padding-right: 1ch;
+    text-indent: 0;
     text-align: right;
     color: var(--comment);
     opacity: 0.6;
